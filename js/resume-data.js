@@ -2,7 +2,7 @@
 // Use **double asterisks** for bold and [text](url) for links.
 // The page's "Save to GitHub" button rewrites this file; edits not yet saved live only in the browser.
 window.DEFAULT_RESUME = {
-  lastUpdated: "05 Aug, 2026",
+  lastUpdated: "09 Dec, 2026",
   page1Jobs: 5,
   fontSize: 7.6,
   name: "Shubham Singhal",
@@ -66,9 +66,13 @@ window.DEFAULT_RESUME = {
       period: "01/09/2025 - Present",
       designation: "Engineer, Mobile - 3",
       achievements: [
-        "Recognition from **Head of Engineering** for delivering stable, high-performing **Profile Entry Point**, received positive feedback from senior leadership and **UK CEO**",
-        "Build & Deployed the **Multi-Payment Option Page** across all billing flows",
-        "Led Integration of **UPI Payments** across all billing flows."
+        "Recognized by **Head of Engineering** and **UK CEO** for delivering a stable, high-performing **Profile Entry Point**",
+        "Built **Multi-Payment Options** (Account, Cards, UPI AutoPay) and led **UPI Payments** integration across all billing flows",
+        "Co-authored **auto-charge architecture** that reversed subscription conversion drops",
+        "Led end-to-end **Business Phone Number (eSIM)** delivery: provisioning, porting, Data Boost",
+        "Built **SDUI** widgets enabling upsells and pricing updates without app releases",
+        "Cut homepage latency via preloading; modularized billing into **Clean Architecture**",
+        "Scaled localization across UK, EU, and India with **Patrol E2E** and **LaunchDarkly** rollouts"
       ],
       location: "Delhi (Remote)"
     },

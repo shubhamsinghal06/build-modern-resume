@@ -261,6 +261,11 @@
     btn.disabled = true;
     updateStatus("Saving to GitHub...");
     try {
+      // Stamp today's date (e.g. "09 Dec, 2026") so the footer reflects each save
+      const now = new Date();
+      data.lastUpdated = `${String(now.getDate()).padStart(2, "0")} ${now.toLocaleString("en-GB", { month: "short" })}, ${now.getFullYear()}`;
+      renderEditor();
+      renderPreview();
       let sha;
       const g = await fetch(`${api}?ref=${encodeURIComponent(c.branch)}`, { headers });
       if (g.ok) sha = (await g.json()).sha;

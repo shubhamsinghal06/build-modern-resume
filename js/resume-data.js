@@ -1,0 +1,224 @@
+// Default resume content, extracted from Shubham_Resume_2026.pptx.
+// Use **double asterisks** for bold and [text](url) for links.
+// The page's "Save to GitHub" button rewrites this file; edits not yet saved live only in the browser.
+window.DEFAULT_RESUME = {
+  lastUpdated: "05 Aug, 2026",
+  page1Jobs: 5,
+  fontSize: 7.6,
+  name: "Shubham Singhal",
+  summary:
+    "**Mobile Engineering Specialist** with 8+ years of experience building high-impact cross-platform mobile applications and mobile SDKs using Flutter, iOS (UIKit & SwiftUI), and Android (Jetpack Compose & XML) - with proven success in fintech and enterprise domains.",
+  contact: [
+    { label: "Mobile", value: "+91-9254715136", href: "tel:+919254715136" },
+    { label: "Email", value: "shubham61722@gmail.com", href: "mailto:shubham61722@gmail.com" },
+    { label: "LinkedIn", value: "linkedin.com/in/shubhamsinghal06", href: "https://linkedin.com/in/shubhamsinghal06" },
+    { label: "Location", value: "Sonipat, Haryana, India | Open to Remote Work or Relocation to Delhi, Noida, Gurgaon", href: "" }
+  ],
+  domains: [
+    "FinTech & Banking",
+    "Insurance",
+    "E-commerce & Retail",
+    "Logistics & Supply Chain",
+    "Healthcare & Healthtech"
+  ],
+  skills: [
+    { label: "Languages & Platforms", value: "Dart, Kotlin, Swift, Java, XML" },
+    { label: "Mobile Frameworks", value: "Flutter, SwiftUI, UIKit, Jetpack Compose" },
+    { label: "Architecture & Principles", value: "OOP, SOLID, MVVM, Clean Architecture, TDD" },
+    { label: "State Management", value: "Bloc, Provider" },
+    { label: "Testing", value: "Unit Tests, Bloc Tests, Repository Tests, Widget Tests, TDD" },
+    { label: "CI/CD & DevOps", value: "Fastlane, Jenkins, GitHub Actions, TestFlight, Azure DevOps" },
+    { label: "SDK Distribution", value: "CocoaPods, Swift Package Manager, Maven Central, pub.dev" },
+    { label: "APIs & Backend Integration", value: "REST, GraphQL, WooCommerce Serverless" },
+    { label: "Databases & Storage", value: "SQLite, Hive, Firestore" },
+    { label: "Cloud & Analytics", value: "Firebase, Adobe Target, Adobe Analytics, Decibel SDK" },
+    { label: "Version Control", value: "GitHub, Bitbucket, Azure Repos" },
+    { label: "UI/UX & Accessibility", value: "Pixel-perfect Design, Adaptive Layouts, VoiceOver, TalkBack, Figma, Zeplin" },
+    { label: "Device Features", value: "Video/Audio Playback, Image Processing, BLE, Haptic Feedback" },
+    { label: "Real-Time Communication", value: "Sockets, Firestore Listeners, ConnectyCube, Quickblox" },
+    { label: "Payment Integration", value: "Razorpay, Paytm, Stripe, Ubiz" },
+    { label: "Maps & Location", value: "Google Maps, Polylines" },
+    { label: "File Handling", value: "CSV Export, PDF Generation" },
+    { label: "Multithreading", value: "Isolate (Dart), Coroutines (Kotlin), DispatchQueue (Swift)" },
+    { label: "Dev Tools", value: "Dart DevTools, Flutter Inspector" },
+    { label: "Conversational UI", value: "Dialogflow, Chatbot" }
+  ],
+  education: [
+    {
+      school: "Deenbandhu Chhotu Ram University",
+      period: "2019 - 2021",
+      lines: ["Course: Master of Business Administration", "Specialisation: International Business", "CGPA: 5.95"]
+    },
+    {
+      school: "Deenbandhu Chhotu Ram University",
+      period: "2014 - 2018",
+      lines: ["Course: B.Tech", "Specialisation: Computer Science Engineering", "Result: 7.41"]
+    },
+    {
+      school: "Bright Scholar Senior Secondary School",
+      period: "",
+      lines: ["12th (CBSE): 86.2% | Year: 2014", "10th (CBSE): 9.2 CGPA | Year: 2012"]
+    }
+  ],
+  experience: [
+    {
+      company: "Tide",
+      period: "01/09/2025 - Present",
+      designation: "Engineer, Mobile - 3",
+      achievements: [
+        "Recognition from **Head of Engineering** for delivering stable, high-performing **Profile Entry Point**, received positive feedback from senior leadership and **UK CEO**",
+        "Build & Deployed the **Multi-Payment Option Page** across all billing flows",
+        "Led Integration of **UPI Payments** across all billing flows."
+      ],
+      location: "Delhi (Remote)"
+    },
+    {
+      company: "Bread Financial",
+      period: "01/07/2025 - 31/08/2025",
+      designation: "Engineer 3",
+      achievements: [
+        "As **Floater Tech Lead**, supporting all 4 mobile teams with technical leadership and architectural oversight.",
+        "Acted as **gatekeeper for the mobile codebase**, ensuring quality, consistency, and scalability.",
+        "Served as the **escalation point for high-priority issues** unresolved by team engineers.",
+        "Addressed critical **technical debt** to improve the CI/CD process and enhance development efficiency."
+      ],
+      location: "Bangalore (Remote)"
+    },
+    {
+      company: "Bread Financial",
+      period: "25/09/2023 - 30/06/2025",
+      designation: "Engineer 2",
+      achievements: [
+        "Designed and delivered **high-impact mobile SDKs** across iOS and Android, unlocking new revenue streams worth millions.",
+        "Honored with the **Hall of Fame Award (2025)** for exceptional performance across 2024.",
+        "Awarded **Q3 Department Award (2024)** for outstanding contributions during the quarter.",
+        "Received **7 consecutive monthly Associate Recognitions** for consistent excellence.",
+        "Recognized as **Mobile SME**, mentoring engineers and **leading onshore/offshore teams** to deliver high-quality solutions.",
+        "Integrated critical third-party SDKs including FraudNet, Adobe Target, Adobe Analytics, and Decibel, strengthening app performance and compliance.",
+        "Certified in Targeted Selection Interview techniques and applied them in hiring, contributing to building stronger teams."
+      ],
+      location: "Bangalore (Remote)"
+    },
+    {
+      company: "Cognizant",
+      period: "22/10/2021 - 22/09/2023",
+      designation: "Associate Project",
+      achievements: [
+        "Recognition from **CEO Ravi Kumar** for designing and developing a native-based Okta Flutter Plugin, now widely adopted across multiple Flutter projects at Cognizant.",
+        "**Trained over 50 associates**, from entry-level freshers to Senior Architects, in Flutter.",
+        "**Led the release of multiple mobile apps** for a single client on both iOS and Android.",
+        "**Authored High-Level Design Documents (HLD) and Low-Level Design Documents (LLD)** to streamline the integration of new features.",
+        "**Assisted** in mobile developer hiring processes."
+      ],
+      location: "Noida"
+    },
+    {
+      company: "Algoworks",
+      period: "25/02/2019 - 20/10/2021",
+      designation: "Software Developer",
+      achievements: [
+        "**Demonstrated leadership** by managing a team of junior Flutter developers across multiple projects, ensuring smooth progression and timely completion",
+        "Consistently entrusted with delayed projects, successfully steering them back on track and achieving on-time delivery through strategic planning and execution",
+        "Provided precise estimations for hybrid and native projects, optimizing resource allocation and streamlining project timelines",
+        "Delivered **multiple** iOS and Android applications to their respective app stores, adhering to platform guidelines and executing seamless release cycles",
+        "Played a key role in **recruitment** by conducting interviews for mobile engineers and assisting in hiring backend engineers to build strong, well-rounded technical teams"
+      ],
+      location: "Noida"
+    },
+    {
+      company: "iWebServices",
+      period: "11/06/2018 - 15/02/2019",
+      designation: "Software Engineer",
+      achievements: [
+        "Worked on multiple projects, specializing in native Android app development with Bluetooth Low Energy (BLE) integration",
+        "Developed image processing solutions to enhance app functionality and user experience",
+        "Created a chatbot using Dialogflow, improving user interactions and engagement"
+      ],
+      location: "Noida"
+    }
+  ],
+  projects: [
+    {
+      name: "Bread Partners SDK",
+      url: "https://github.com/getbread/breadfinancial-brand-partners-ios",
+      points: [
+        "Designed UI components and WebView-based flows to facilitate in-app credit applications and purchases.",
+        "Android SDK: [GitHub Link](https://github.com/getbread/breadfinancial-brand-partners-android)",
+        "CocoaPods SDK: [GitHub Link](https://github.com/getbread/breadfinancial-brand-partners-ios)",
+        "Swift Package Manager SDK: [GitHub Link](https://github.com/getbread/breadfinancial-brand-partners-ios-swift)"
+      ]
+    },
+    {
+      name: "Bread Financial",
+      url: "https://apps.apple.com/us/app/bread-financial/id1600495551",
+      points: [
+        "Banking application that provides payment solutions and credit cards for over 400 brands. It includes functionalities such as FraudNet SDK, screen recordings, Crashlytics, and brand-specific colors/images."
+      ]
+    },
+    {
+      name: "HTH GeoBlue",
+      url: "https://apps.apple.com/us/app/geoblue/id500753535",
+      points: [
+        "Optimized the app for smooth and inclusive use, from finding doctors to submitting claims.",
+        "Created a native Okta Flutter plugin for the HTH GeoBlue app, enabling secure global healthcare services.",
+        "Integrated TalkBack and VoiceOver support for accessibility to visually impaired users."
+      ]
+    },
+    {
+      name: "Flowly App",
+      url: "https://apps.apple.com/us/app/flowly-relaxation-training/id1485955236",
+      points: [
+        "Built Flowly Relaxation Training app with Unity modules for immersive experiences.",
+        "Integrated GraphQL APIs for real-time data flow."
+      ]
+    },
+    {
+      name: "SkWids",
+      url: "https://play.google.com/store/apps/details?id=com.skwids&hl=en_NZ&pli=1",
+      points: [
+        "Maintained and enhanced the Android application, including a custom bundle library with local assets, MP3 files, background images, and SQLite tables.",
+        "Contributed to the integration of haptic feedback for improved user interactions."
+      ]
+    },
+    {
+      name: "Shadow Book App",
+      url: "https://apps.apple.com/tr/app/shadow-book-enterprise/id1536476052?platform=iphone",
+      points: [
+        "Developed Rifle Inventory App for Army personnel",
+        "Features CSV file creator, PDF generator, and custom theme for personalized aesthetics.",
+        "Supports local database migration for seamless data management.",
+        "Supports light and dark theme modes."
+      ]
+    },
+    {
+      name: "Republic of Chicken",
+      url: "https://fisheyedesign.in/republic-of-chicken/",
+      points: [
+        "Integrated Google Maps with polylines for smooth and real-time delivery tracking.",
+        "Implemented Razorpay and Paytm for seamless payment processing and transactions.",
+        "Powered by a WooCommerce serverless backend, ensuring fast and scalable performance."
+      ]
+    },
+    {
+      name: "Base Classes Package",
+      url: "https://pub.dev/packages/base_classes",
+      points: [
+        "Developed and published a package on pub.dev.",
+        "Contains various reusable widgets for easy integration in widget creation."
+      ]
+    }
+  ],
+  certifications: [
+    "Certification in Targeted Selection Interview Techniques (04/01/2024)",
+    "Flutter 101 issued by Cognizant (29/05/2023)",
+    "iOS 101 issued by Cognizant (18/11/2022)",
+    "Native Android Application Development issued by APSMiND (01/07/2016)",
+    "Certified in C/C++ programming by MexCom Computer Education (01/06//2010)."
+  ],
+  awards: [
+    "Honored with the prestigious **Hall of Fame Award, 2025**, in recognition of impactful contributions and exceptional performance throughout the entire year of 2024.",
+    "Honored with **Q3 Department Award, 2024**, for outstanding contributions and impactful performance throughout the third quarter.",
+    "Achieved **7 consecutive monthly Associate Recognitions** for consistent exceptional performance and dedication.",
+    "Recognition from **CEO Ravi Kumar** for designing and developing a native-based Okta Flutter Plugin, now widely adopted across multiple Flutter projects at Cognizant."
+  ]
+};

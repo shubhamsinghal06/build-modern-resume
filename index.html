@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume Builder - Shubham Singhal</title>
+  <meta name="theme-color" content="#2e3a47">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <strong>Resume Builder</strong>
+    <span class="status" id="status"></span>
+    <span class="spacer"></span>
+    <label class="zoom">Zoom
+      <select id="zoom">
+        <option value="0.6">60%</option>
+        <option value="0.8" selected>80%</option>
+        <option value="1">100%</option>
+      </select>
+    </label>
+    <button id="btn-gh-save" class="primary">Save to GitHub</button>
+    <button id="btn-gh-settings" title="GitHub repo and token settings">GitHub settings</button>
+    <button id="btn-pdf">Export PDF</button>
+    <button id="btn-pptx">Export PPTX</button>
+    <button id="btn-json">Download JSON</button>
+    <button id="btn-import">Import JSON</button>
+    <button id="btn-reset" class="danger">Reset</button>
+    <input type="file" id="file-import" accept="application/json,.json" hidden>
+  </header>
+
+  <dialog id="gh-dialog">
+    <form id="gh-form" method="dialog">
+      <h3>Save to GitHub</h3>
+      <p class="hint">Commits <code>js/resume-data.js</code> to your repo with the GitHub Contents API. Use a <strong>fine-grained personal access token</strong> limited to this one repository with <strong>Contents: Read and write</strong> only, and a short expiry. It is stored in this browser's localStorage (plain text), never in the repo. Don't use it on a shared computer.</p>
+      <label>Owner <input id="gh-owner" type="text" required></label>
+      <label>Repository <input id="gh-repo" type="text" required></label>
+      <label>Branch <input id="gh-branch" type="text" required></label>
+      <label>File path <input id="gh-path" type="text" required></label>
+      <label>Token <input id="gh-token" type="password" autocomplete="off" placeholder="github_pat_..." required></label>
+      <div class="dlg-actions">
+        <button type="button" id="gh-forget" class="danger-text">Remove token</button>
+        <span class="spacer"></span>
+        <button type="button" id="gh-cancel">Cancel</button>
+        <button type="submit" class="primary-dark">Save settings</button>
+      </div>
+    </form>
+  </dialog>
+
+  <main class="layout">
+    <aside class="editor" id="editor"></aside>
+    <section class="preview" id="preview"></section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/pptxgenjs@3.12.0/dist/pptxgen.bundle.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+  <script src="js/resume-data.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/export-pptx.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -93,13 +93,14 @@ window.DEFAULT_RESUME = {
       period: "25/09/2023 - 30/06/2025",
       designation: "Engineer 2",
       achievements: [
-        "Designed and delivered **high-impact mobile SDKs** across iOS and Android, unlocking new revenue streams worth millions.",
-        "Honored with the **Hall of Fame Award (2025)** for exceptional performance across 2024.",
-        "Awarded **Q3 Department Award (2024)** for outstanding contributions during the quarter.",
-        "Received **7 consecutive monthly Associate Recognitions** for consistent excellence.",
-        "Recognized as **Mobile SME**, mentoring engineers and **leading onshore/offshore teams** to deliver high-quality solutions.",
-        "Integrated critical third-party SDKs including FraudNet, Adobe Target, Adobe Analytics, and Decibel, strengthening app performance and compliance.",
-        "Certified in Targeted Selection Interview techniques and applied them in hiring, contributing to building stronger teams."
+        "Solely **Developed** and **Delivered** a **High-Impact Mobile SDK** across iOS and Android, enabling new revenue streams. Built the iOS SDK using **Swift**, **UIKit**, and **SwiftUI**, distributed through **CocoaPods** and **Swift Package Manager**; built the Android SDK using **Kotlin**, **Jetpack Compose**, and **XML-based UI**, distributed through **Maven Central**.",
+        "**Received the Hall of Fame Award (2025)** for exceptional contributions throughout 2024, along with the **Q3 Department Award (2024)** and **7 Consecutive Monthly Associate Recognitions** for consistent performance and dedication.",
+        "**Spearheaded Solution Documentation and Feature Requirements**, translating functional needs into technical solutions and supporting seamless integration of new mobile application features.",
+        "**Established Comprehensive Mobile Development Guidelines** covering **Engineer Onboarding**, **Coding Standards**, **Git Pre-PR Checklists**, **Deployment Workflows**, and **Team Collaboration Processes**, ensuring consistency across development teams.",
+        "**Led and Supervised Mobile Releases** across iOS and Android, ensuring streamlined deployments and consistent delivery.",
+        "**Fostered Cross-Team Collaboration** to maintain operational excellence, coordinate engineering efforts, and meet project timelines.",
+        "**Contributed to Mobile Developer Hiring** and earned certification in **Targeted Selection Interview** techniques."
+      
       ],
       location: "Bangalore (Remote)"
     },

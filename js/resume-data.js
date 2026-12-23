@@ -109,11 +109,11 @@ window.DEFAULT_RESUME = {
       period: "22/10/2021 - 22/09/2023",
       designation: "Associate Project",
       achievements: [
-        "Recognition from **CEO Ravi Kumar** for designing and developing a native-based Okta Flutter Plugin, now widely adopted across multiple Flutter projects at Cognizant.",
-        "**Trained over 50 associates**, from entry-level freshers to Senior Architects, in Flutter.",
-        "**Led the release of multiple mobile apps** for a single client on both iOS and Android.",
-        "**Authored High-Level Design Documents (HLD) and Low-Level Design Documents (LLD)** to streamline the integration of new features.",
-        "**Assisted** in mobile developer hiring processes."
+        "Received **CEO Ravi Kumar's Recognition** for designing and developing a **Native-Backed Okta Flutter Plugin**, which was subsequently adopted across multiple Flutter projects at Cognizant.",
+        "**Trained 50+ Associates** in Flutter development, ranging from **Entry-Level Engineers to Senior Architects**, strengthening Flutter expertise across the organization.",
+        "**Led the Release of Multiple Mobile Applications** for a single client across iOS and Android, ensuring smooth deployments and compliance with platform guidelines.",
+        "**Authored High-Level Design (HLD) and Low-Level Design (LLD) Documents** to define technical solutions and streamline the integration of new features.",
+        "**Contributed to Mobile Developer Hiring** by participating in recruitment processes."
       ],
       location: "Noida"
     },

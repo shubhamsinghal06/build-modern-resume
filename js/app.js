@@ -33,6 +33,15 @@
   }
   let state = loadState();
   let data = state.data;
+  // Refresh the footer date even when this browser restores previously saved local edits.
+  data.lastUpdated = today;
+  try {
+    const baseline = JSON.parse(state.base);
+    baseline.lastUpdated = today;
+    state.base = JSON.stringify(baseline);
+  } catch (e) {
+    state.base = repoJson();
+  }
   const persist = () => localStorage.setItem(KEY, JSON.stringify({ base: state.base, data, savedAt: state.savedAt || 0 }));
   persist();
 

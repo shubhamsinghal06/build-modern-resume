@@ -80,10 +80,11 @@ window.DEFAULT_RESUME = {
       period: "01/07/2025 - 31/08/2025",
       designation: "Engineer 3",
       achievements: [
-        "As **Floater Tech Lead**, supporting all 4 mobile teams with technical leadership and architectural oversight.",
-        "Acted as **gatekeeper for the mobile codebase**, ensuring quality, consistency, and scalability.",
-        "Served as the **escalation point for high-priority issues** unresolved by team engineers.",
-        "Addressed critical **technical debt** to improve the CI/CD process and enhance development efficiency."
+        "Provided **Technical Leadership** and **Architectural Oversight** across multiple iOS and Android mobile teams.",
+        "Acted as the **Gatekeeper for the Mobile Codebase**, ensuring engineering quality, consistency, and scalability.",
+        "Served as the **Escalation Point** for **High-Priority Issues** that required deeper technical investigation beyond individual team engineers.",
+        "Led **Mentoring** and **Onboarding** of engineers, serving as a **Go-to Expert** for **System Architecture**, **Application Flows**, and **Integration Patterns**.",
+        "Addressed critical **Technical Debt** to improve the **CI/CD Process** and enhance **Development Efficiency**."
       ],
       location: "Bangalore (Remote)"
     },

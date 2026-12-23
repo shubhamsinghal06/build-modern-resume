@@ -4,6 +4,15 @@
   const clone = (o) => JSON.parse(JSON.stringify(o));
   const esc = window.resumeUtils.esc;
 
+  // Keep the template's footer date current on every load, regardless of the
+  // date stored in the source file or a previous browser-local edit.
+  function currentResumeDate() {
+    const now = new Date();
+    return `${String(now.getDate()).padStart(2, "0")} ${now.toLocaleString("en-GB", { month: "short" })}, ${now.getFullYear()}`;
+  }
+  const today = currentResumeDate();
+  window.DEFAULT_RESUME.lastUpdated = today;
+
   // ---------- load: repo version (js/resume-data.js) vs this browser's edits ----------
   // localStorage keeps { base, data, savedAt }: base = the repo version the edits started from.
   const repoJson = () => JSON.stringify(window.DEFAULT_RESUME);

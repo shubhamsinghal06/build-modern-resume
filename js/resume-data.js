@@ -64,7 +64,7 @@ window.DEFAULT_RESUME = {
   experience: [
     {
       company: "Tide",
-      period: "01/09/2025 - Present",
+      period: "01/09/2025 - 06/02/2027",
       designation: "Engineer, Mobile - 3",
       achievements: [
         "Led the implementation and rollout of **UPI Payments** across all billing flows, expanding payment capabilities.",

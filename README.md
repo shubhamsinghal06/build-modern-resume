@@ -14,7 +14,15 @@ Resume content lives in `js/resume-data.js`. The page renders the resume as two 
 
 The run configuration is already included in `.vscode/launch.json` and `.vscode/tasks.json`. You need Python 3 and Google Chrome installed. No VS Code extension or package installation is required when using the built-in JavaScript debugger.
 
-### Option 2: Open in any browser
+### Option 2: Run from IntelliJ IDEA
+
+1. Open the project folder in IntelliJ IDEA.
+2. Open the built-in Terminal and run `bash scripts/serve.sh` from the project root. Keep this terminal session running.
+3. Select **Resume Builder: Browser** from the run-configuration dropdown and click **Run** (or **Debug** to attach the JavaScript debugger). IntelliJ opens the builder at [http://localhost:8000](http://localhost:8000).
+
+The shared browser run configuration is stored in `.run/Resume_Builder.run.xml`. It launches/debugs the browser URL; the local server is started separately using the terminal command above. JavaScript debugging availability depends on the JavaScript/Browser Debug support in your IntelliJ IDEA edition and installed plugins.
+
+### Option 3: Open in any browser
 
 From the project root, run:
 

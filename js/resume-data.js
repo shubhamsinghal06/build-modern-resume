@@ -122,11 +122,11 @@ window.DEFAULT_RESUME = {
       period: "25/02/2019 - 20/10/2021",
       designation: "Software Developer",
       achievements: [
-        "**Demonstrated leadership** by managing a team of junior Flutter developers across multiple projects, ensuring smooth progression and timely completion",
-        "Consistently entrusted with delayed projects, successfully steering them back on track and achieving on-time delivery through strategic planning and execution",
-        "Provided precise estimations for hybrid and native projects, optimizing resource allocation and streamlining project timelines",
-        "Delivered **multiple** iOS and Android applications to their respective app stores, adhering to platform guidelines and executing seamless release cycles",
-        "Played a key role in **recruitment** by conducting interviews for mobile engineers and assisting in hiring backend engineers to build strong, well-rounded technical teams"
+        "**Trusted to Revive Delayed Projects**, successfully bringing them back on track through strategic planning, execution, and effective coordination to achieve timely delivery.",
+        "**Led and Managed Teams of Junior Flutter Developers** across multiple projects, ensuring smooth execution, team coordination, and timely completion.",
+        "**Delivered Multiple iOS and Android Applications** to their respective app stores, ensuring platform compliance and seamless release cycles.",
+        "**Provided Accurate Project Estimates** for hybrid and native mobile applications, supporting effective resource allocation and realistic project timelines.",
+        "**Contributed to Technical Recruitment** by conducting interviews for mobile engineering candidates and assisting in backend engineer hiring."
       ],
       location: "Noida"
     },

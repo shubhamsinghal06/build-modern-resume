@@ -41,6 +41,7 @@ window.DEFAULT_RESUME = {
     { label: "File Handling", value: "CSV Export, PDF Generation" },
     { label: "Multithreading", value: "Isolate (Dart), Coroutines (Kotlin), DispatchQueue (Swift)" },
     { label: "Dev Tools", value: "Dart DevTools, Flutter Inspector" },
+    { label: "AI & Developer Tools", value: "Claude Code, Cursor, GitHub Copilot, AI-Assisted Software Development, AI-Driven SDLC, Prompt Engineering" },
     { label: "Conversational UI", value: "Dialogflow, Chatbot" }
   ],
   education: [

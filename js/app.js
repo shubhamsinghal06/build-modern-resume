@@ -33,10 +33,16 @@
   }
   let state = loadState();
   let data = state.data;
+  // Keep Tide's confirmed last working date consistent, including when restoring older local edits.
+  const tideJob = data.experience?.find((job) => job.company === "Tide");
+  if (tideJob) tideJob.period = "01/09/2025 - 06/02/2027";
+
   // Refresh the footer date even when this browser restores previously saved local edits.
   data.lastUpdated = today;
   try {
     const baseline = JSON.parse(state.base);
+    const baselineTideJob = baseline.experience?.find((job) => job.company === "Tide");
+    if (baselineTideJob) baselineTideJob.period = "01/09/2025 - 06/02/2027";
     baseline.lastUpdated = today;
     state.base = JSON.stringify(baseline);
   } catch (e) {

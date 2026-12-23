@@ -71,6 +71,9 @@ window.DEFAULT_RESUME = {
         "Delivered **Business Phone Number (eSIM)** capabilities, including provisioning, number porting, and Data Boost.",
         "Worked on **Subscription** features, including **Plan Upgrades & Downgrades**, enhancing subscription management.",
         "Leveraged **Backend-for-Frontend (BFF)** services to deliver dynamic **Server-Driven UI (SDUI)** and remotely configurable content.",
+        "Contributed to **BFF and MPO** implementation, supporting scalable backend integration and flexible payment experiences.",
+        "Adopted an **AI-driven SDLC** approach, integrating AI-assisted workflows into day-to-day software development.",
+        "Leveraged **Claude Code** and **Cursor** to accelerate development, streamline refactoring, and improve engineering productivity.",
         "Collaborated with cross-functional teams to deliver **scalable, high-quality** mobile billing solutions."
       ],
       location: "Delhi (Remote)"

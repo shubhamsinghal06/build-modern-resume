@@ -17,10 +17,11 @@ The run configuration is already included in `.vscode/launch.json` and `.vscode/
 ### Option 2: Run from IntelliJ IDEA
 
 1. Open the project folder in IntelliJ IDEA.
-2. Open the built-in Terminal and run `bash scripts/serve.sh` from the project root. Keep this terminal session running.
-3. Select **Resume Builder: Browser** from the run-configuration dropdown and click **Run** (or **Debug** to attach the JavaScript debugger). IntelliJ opens the builder at [http://localhost:8000](http://localhost:8000).
+2. Select **Resume Builder: IntelliJ** from the run-configuration dropdown.
+3. Click **Run**. IntelliJ starts the Python HTTP server, waits until it is ready, and opens [http://localhost:8000](http://localhost:8000) in your default browser.
+4. Keep the run configuration running while editing. Click **Stop** in IntelliJ to stop the server.
 
-The shared browser run configuration is stored in `.run/Resume_Builder.run.xml`. It launches/debugs the browser URL; the local server is started separately using the terminal command above. JavaScript debugging availability depends on the JavaScript/Browser Debug support in your IntelliJ IDEA edition and installed plugins.
+The shared configuration is stored in `.run/Resume_Builder.run.xml` and runs `scripts/serve-and-open.sh`. It requires Python 3, `curl`, and macOS's `open` command. If port 8000 is already serving this project, the script reuses that server and opens the page without starting a second one.
 
 ### Option 3: Open in any browser
 

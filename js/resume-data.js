@@ -2,7 +2,7 @@
 // Use **double asterisks** for bold and [text](url) for links.
 // The page's "Save to GitHub" button rewrites this file; edits not yet saved live only in the browser.
 window.DEFAULT_RESUME = {
-  lastUpdated: "09 Dec, 2026",
+  lastUpdated: (() => { const now = new Date(); return `${String(now.getDate()).padStart(2, "0")} ${now.toLocaleString("en-GB", { month: "short" })}, ${now.getFullYear()}`; })(),
   page1Jobs: 5,
   fontSize: 7.6,
   name: "Shubham Singhal",

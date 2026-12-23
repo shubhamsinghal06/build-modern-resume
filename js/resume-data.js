@@ -135,9 +135,9 @@ window.DEFAULT_RESUME = {
       period: "11/06/2018 - 15/02/2019",
       designation: "Software Engineer",
       achievements: [
-        "Worked on multiple projects, specializing in native Android app development with Bluetooth Low Energy (BLE) integration",
-        "Developed image processing solutions to enhance app functionality and user experience",
-        "Created a chatbot using Dialogflow, improving user interactions and engagement"
+        "Specialized in **Native Android Application Development** across multiple projects, implementing **Bluetooth Low Energy (BLE) Integrations** for connected-device functionality.",
+        "Developed **Image Processing Solutions** to enhance application capabilities and improve user experience.",
+        "Built a **Chatbot using Dialogflow**, improving user interactions and engagement."
       ],
       location: "Noida"
     }

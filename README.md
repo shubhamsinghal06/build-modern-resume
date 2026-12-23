@@ -37,6 +37,8 @@ Then open [http://localhost:8000](http://localhost:8000) in your browser. Keep t
 
 ## Update your resume
 
+The resume footer's **Last Updated** date automatically reflects the current local date whenever the builder is opened. Saving to GitHub also stamps the date before committing the resume data.
+
 1. **Edit in the browser:** Use the left panel to update the resume. Changes autosave in that browser's local storage.
 2. **Update the source data:** Edit `js/resume-data.js` when you want to make changes directly in the repository. This is the source file loaded by the page.
 3. **Save to GitHub from the editor:** The **Save to GitHub** action commits `js/resume-data.js` directly to the configured repository. On first use, configure the owner, repository, branch, file path, and a fine-grained personal access token with **Contents: Read and write** access. The token is stored in that browser's local storage.

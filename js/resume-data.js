@@ -66,13 +66,12 @@ window.DEFAULT_RESUME = {
       period: "01/09/2025 - Present",
       designation: "Engineer, Mobile - 3",
       achievements: [
-        "Recognized by **Head of Engineering** and **UK CEO** for delivering a stable, high-performing **Profile Entry Point**",
-        "Built **Multi-Payment Options** (Account, Cards, UPI AutoPay) and led **UPI Payments** integration across all billing flows",
-        "Co-authored **auto-charge architecture** that reversed subscription conversion drops",
-        "Led end-to-end **Business Phone Number (eSIM)** delivery: provisioning, porting, Data Boost",
-        "Built **SDUI** widgets enabling upsells and pricing updates without app releases",
-        "Cut homepage latency via preloading; modularized billing into **Clean Architecture**",
-        "Scaled localization across UK, EU, and India with **Patrol E2E** and **LaunchDarkly** rollouts"
+              "Led the implementation and rollout of **UPI Payments** across all billing flows, expanding payment capabilities.",
+              "Built & Deployed the **Multi-Payment Page**, enabling a seamless billing experience with multiple payment options.",
+              "Delivered **Business Phone Number (eSIM)** capabilities, including provisioning, number porting, and Data Boost.",
+              "Worked on **Subscription** features, including **Plan Upgrades & Downgrades**, enhancing subscription management.",
+              "Leveraged **Backend-for-Frontend (BFF)** services to deliver dynamic **Server-Driven UI (SDUI)** and remotely configurable content.",
+              "Collaborated with cross-functional teams to deliver **scalable, high-quality** mobile billing solutions."
       ],
       location: "Delhi (Remote)"
     },

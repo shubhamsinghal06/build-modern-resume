@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component name="ProjectRunConfigurationManager">
-  <configuration default="false" name="Resume Builder: Browser" type="JavaScriptDebugType" factoryName="JavaScript Debug">
+  <configuration default="false" name="Resume Builder: Browser" type="JavascriptDebugType" factoryName="JavaScript Debug" uri="http://localhost:8000">
     <method v="2" />
-    <option name="url" value="http://localhost:8000" />
   </configuration>
 </component>
